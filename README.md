@@ -31,10 +31,9 @@ $$
 - **Libraries:** `forecast`, `tseries`, `FinTS`, `lmtest`, `tsoutliers`, Base R (`HoltWinters`, `arima`, `t.test`)
 
 ## 📂 Repository Contents
-- `data/` — Monthly ASPI time-series dataset (2015–2025)
-- `report/` — Full research report (PDF)
-- `presentation/` — Project presentation slides
-- `scripts/` — R scripts for t-test, Holt-Winters, SARIMA, and ARIMA-ITS modeling
+- `ASPI not upgraded.xlsx/` — Monthly ASPI time-series dataset (2015–2025)
+- `final_report___sc_2022_12927/` — Full research report (PDF)
+
 
 ## 🎓 Academic Context
 Conducted as a Level III Case Study II (MFM 3151) in the **Department of Mathematics, Faculty of Science, University of Ruhuna, Sri Lanka**, under the supervision of **Dr. K. D. Prasangika**.
